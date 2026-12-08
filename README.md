@@ -1,2 +1,5 @@
-# codeaibc-manahil-school-management-system
-SCHOOL MANAGEMENT SYSTEM by Manahil Fatima
+# SCHOOL MANAGEMENT SYSTEM
+
+Built by **Manahil Fatima** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/manahil/school-management-system/
